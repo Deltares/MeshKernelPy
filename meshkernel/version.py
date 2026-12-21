@@ -1,5 +1,5 @@
 # MeshKernelPy version
-__version__ = "8.4.1"
+__version__ = "8.4.2"
 
 # MeshKernel version
-__backend_version__ = "8.4.1"
+__backend_version__ = "8.4.2"
